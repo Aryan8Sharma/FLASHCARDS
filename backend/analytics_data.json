@@ -1,0 +1,103 @@
+{
+  "uploads": [
+    {
+      "filename": "sample_lecture.pdf",
+      "timestamp": "2025-12-02T07:28:18.187620"
+    },
+    {
+      "filename": "sample_lecture.pdf",
+      "timestamp": "2025-12-02T07:31:14.971742"
+    },
+    {
+      "filename": "lbdl.pdf",
+      "timestamp": "2025-12-02T12:17:57.101264"
+    },
+    {
+      "filename": "CMPE258 Lecture3 final0828.pdf",
+      "timestamp": "2025-12-02T12:21:00.701878"
+    },
+    {
+      "filename": "CMPE258 Lecture3 final0828.pdf",
+      "timestamp": "2025-12-02T13:07:50.418830"
+    },
+    {
+      "filename": "CMPE258 Midterm Review.pdf",
+      "timestamp": "2025-12-07T12:49:39.058577"
+    },
+    {
+      "filename": "CMPE258 Midterm Review.pdf",
+      "timestamp": "2025-12-07T12:52:54.242020"
+    }
+  ],
+  "flashcards": [
+    {
+      "count": 5,
+      "timestamp": "2025-12-02T07:28:35.260555"
+    },
+    {
+      "count": 5,
+      "timestamp": "2025-12-02T07:31:30.438341"
+    },
+    {
+      "count": 5,
+      "timestamp": "2025-12-02T12:18:16.730317"
+    },
+    {
+      "count": 5,
+      "timestamp": "2025-12-02T12:21:13.221847"
+    },
+    {
+      "count": 5,
+      "timestamp": "2025-12-02T13:08:03.838118"
+    }
+  ],
+  "summaries": [
+    {
+      "timestamp": "2025-12-02T07:28:22.425930"
+    },
+    {
+      "timestamp": "2025-12-02T07:31:18.652897"
+    },
+    {
+      "timestamp": "2025-12-02T12:18:04.468266"
+    },
+    {
+      "timestamp": "2025-12-02T12:21:03.786852"
+    },
+    {
+      "timestamp": "2025-12-02T13:07:54.718899"
+    }
+  ],
+  "questions": [
+    {
+      "question": "hey chat tell me something about our document",
+      "timestamp": "2025-12-02T07:32:10.978149"
+    },
+    {
+      "question": "what are the key tradeoffs you can get from the pdf",
+      "timestamp": "2025-12-02T07:32:29.411689"
+    },
+    {
+      "question": "what improvements can you add?",
+      "timestamp": "2025-12-02T07:32:44.046214"
+    },
+    {
+      "question": "thank you chat",
+      "timestamp": "2025-12-02T07:32:58.149398"
+    },
+    {
+      "question": "Who is the author of The Little Book of Deep Learning?",
+      "timestamp": "2025-12-02T12:18:34.088555"
+    },
+    {
+      "question": "what is the difference between machine and deep learning",
+      "timestamp": "2025-12-02T13:08:48.275740"
+    }
+  ],
+  "totals": {
+    "uploads": 7,
+    "flashcards": 25,
+    "summaries": 5,
+    "questions": 6
+  }
+}

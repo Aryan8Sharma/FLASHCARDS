@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pymupdf
+langchain
+langchain-huggingface
+sentence-transformers
+langchain-community
+faiss-cpu
+python-dotenv
+reportlab
+google-genai
