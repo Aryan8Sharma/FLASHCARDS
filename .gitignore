@@ -4,3 +4,80 @@ node_modules/
 __pycache__/
 *.pyc
 .env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# macOS
+.DS_Store
+
+# Node / Frontend
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Testing
+coverage/
+
+# Next.js
+.next/
+out/
+
+# Production
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+.next/
+build/
+dist/
+
+# Data / Cache (IMPORTANT)
+*.sqlite3
+*.db
+data/
+uploads/
+media/
+
+# Env
+.env
+
+# OS
+.DS_Store
+
+# Python virtual environments
+venv/
+.venv/
+
+# Uploads or generated files
+uploads/
+*.pdf
+*.db
+*.sqlite3
+
+
